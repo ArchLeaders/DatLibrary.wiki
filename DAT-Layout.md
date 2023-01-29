@@ -15,6 +15,7 @@
 | 0x00 | Int32 | Archive ID |
 | 0x04 | Int32 | File Count (Unknown on newer formats) |
 | 0x08 | Byte[n*16] | Table Entries |
+| ---- | Int32 | String Info Entries Count |
 | ---- | Byte[n*12] | String Info Entries (n*8 on some formats) |
 
 ### Table Entry
